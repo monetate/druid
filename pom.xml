@@ -135,12 +135,12 @@
         <caffeine.version>3.3.1</caffeine.version>
         <jacoco.version>0.8.16</jacoco.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <hibernate-validator.version>9.1.6.Final</hibernate-validator.version>
+        <hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
         <httpclient.version>4.5.14</httpclient.version>
         <httpcore5.version>5.5</httpcore5.version>
         <okhttp.version>5.5.1</okhttp.version>
         <kubernetes.client.version>25.0.0-legacy</kubernetes.client.version>
-        <zookeeper.version>3.9.7</zookeeper.version>
+        <zookeeper.version>3.10.0</zookeeper.version>
         <checkerframework.version>4.4.0</checkerframework.version>
         <com.google.apis.compute.version>v1-rev20230606-2.0.0</com.google.apis.compute.version>
         <com.google.cloud.libraries-bom.version>26.94.0</com.google.cloud.libraries-bom.version>
@@ -1568,7 +1568,7 @@
           <dependency>
               <groupId>org.jruby.joni</groupId>
               <artifactId>joni</artifactId>
-              <version>2.2.10</version>
+              <version>2.2.12</version>
           </dependency>
             <dependency>
                 <groupId>org.testcontainers</groupId>
@@ -1638,7 +1638,7 @@
                 <!-- Resolves ${revision} in installed/deployed POMs so that consumers can resolve parent POMs. -->
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
-                <version>1.9.0</version>
+                <version>1.10.0</version>
                 <configuration>
                     <updatePomFile>true</updatePomFile>
                     <flattenMode>resolveCiFriendliesOnly</flattenMode>
@@ -1886,7 +1886,7 @@
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>animal-sniffer-maven-plugin</artifactId>
-                <version>1.29.1</version>
+                <version>1.29.2</version>
                 <executions>
                     <execution>
                         <id>check-java-api</id>
